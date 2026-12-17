@@ -25,7 +25,8 @@
  <ul>
  <li>Email và mã một lần (OTP) gửi qua email, hoặc email và mật khẩu.</li>
  <li><b>Đăng nhập bằng Apple:</b> mã định danh Apple, email (có thể là email ẩn danh do Apple chuyển tiếp) và tên nếu bạn cho phép.</li>
- <li><b>Đăng nhập bằng Google</b> hoặc <b>Facebook:</b> tên, địa chỉ email và ảnh đại diện từ tài khoản đó. Chúng tôi không nhận mật khẩu, danh sách bạn bè hay bài đăng của bạn.</li>
+ <li><b>Đăng nhập bằng Google:</b> tên, địa chỉ email và ảnh đại diện từ tài khoản Google. Chúng tôi không nhận mật khẩu của bạn.</li>
+ <li><b>Hồ sơ nhanh (không cần email):</b> tên, tuổi, giới tính và ảnh đại diện bạn tự nhập. Hồ sơ này được hiển thị cho gia sư để họ liên hệ với bạn.</li>
  </ul></li>
 <li><b>Tiến độ học:</b> bài đã học, điểm XP, chuỗi ngày, từ cần ôn, kết quả thi thử, trạng thái của Yongi, cài đặt (ngôn ngữ, giờ nhắc học). Phần lớn lưu trên máy; khi bạn đăng nhập, một phần được đồng bộ lên máy chủ.</li>
 <li><b>Tin nhắn với AI Yongi:</b> nội dung bạn gõ trong phần trò chuyện và phần chấm câu. App hỏi bạn đồng ý trước lần đầu gửi dữ liệu cho AI.</li>
@@ -55,10 +56,9 @@
 <h2>4. Bên xử lý dữ liệu</h2>
 <div class="scroll"><table>
 <tr><th>Nhà cung cấp</th><th>Việc họ làm</th></tr>
-<tr><td>Supabase</td><td>Lưu tài khoản, tiến độ, chợ gia sư; gửi email đăng nhập</td></tr>
+<tr><td>Supabase</td><td>Lưu tài khoản, tiến độ, ảnh đại diện, chợ gia sư; gửi email đăng nhập</td></tr>
 <tr><td>Anthropic</td><td>Mô hình AI tạo câu trả lời của AI Yongi</td></tr>
 <tr><td>Apple, Google</td><td>Thanh toán trong ứng dụng; đăng nhập bằng Apple/Google</td></tr>
-<tr><td>Meta (Facebook)</td><td>Đăng nhập bằng Facebook</td></tr>
 <tr><td>RevenueCat</td><td>Xác nhận giao dịch và trạng thái gói đăng ký</td></tr>
 <tr><td>Expo</td><td>Phát hành bản cập nhật ứng dụng và thông báo đẩy</td></tr>
 </table></div>
@@ -95,7 +95,8 @@
  <ul>
  <li>Email with a one-time code (OTP) sent by email, or email and password.</li>
  <li><b>Sign in with Apple:</b> your Apple user identifier, email (possibly an Apple private relay address) and name if you choose to share it.</li>
- <li><b>Sign in with Google</b> or <b>Facebook:</b> your name, email address and profile picture from that account. We never receive your password, friend list or posts.</li>
+ <li><b>Sign in with Google:</b> your name, email address and profile picture from your Google account. We never receive your password.</li>
+ <li><b>Quick profile (no email):</b> the name, age, gender and profile photo you enter. This profile is shown to tutors so they can contact you.</li>
  </ul></li>
 <li><b>Learning progress:</b> lessons completed, XP, streak, review words, mock test results, Yongi's status and settings (language, reminder time). Most of it is stored on your device; when you are signed in, part of it is synced to our server.</li>
 <li><b>Messages to AI Yongi:</b> what you type in chat and sentence correction. The app asks for your consent before sending anything to the AI for the first time.</li>
@@ -125,10 +126,9 @@
 <h2>4. Service providers</h2>
 <div class="scroll"><table>
 <tr><th>Provider</th><th>Purpose</th></tr>
-<tr><td>Supabase</td><td>Accounts, progress, tutor marketplace; sign-in emails</td></tr>
+<tr><td>Supabase</td><td>Accounts, progress, profile photos, tutor marketplace; sign-in emails</td></tr>
 <tr><td>Anthropic</td><td>AI model that generates AI Yongi replies</td></tr>
 <tr><td>Apple, Google</td><td>In-app purchases; Sign in with Apple / Google</td></tr>
-<tr><td>Meta (Facebook)</td><td>Facebook Login</td></tr>
 <tr><td>RevenueCat</td><td>Purchase validation and subscription status</td></tr>
 <tr><td>Expo</td><td>App updates and push notifications</td></tr>
 </table></div>
